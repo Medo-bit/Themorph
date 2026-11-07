@@ -11,7 +11,7 @@ on:
       test-tag:
         description: 'Tag to update badge manually'
         required: true
-        default: 'v4.2.1'
+        default: 'v5.0.0'
         type: string
 
 jobs:
@@ -20,8 +20,8 @@ jobs:
     if: github.event_name == 'release'
     runs-on: windows-latest
     env:
-      PACKAGE_ID: Medoo.ThemeSwitcher
-      INSTALLER_NAME: ThemeSwitcher_Setup.exe
+      PACKAGE_ID: Medoo.Themorph
+      INSTALLER_NAME: Themorph_Setup.exe
       ARCH: x64
     steps:
       - name: Verify release asset exists
@@ -61,7 +61,7 @@ jobs:
     if: github.event_name == 'repository_dispatch' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     env:
-      GIST_ID: 054b1958bd619172448d0e730de0cb47 # 👈 ضع رقم الـ Gist هنا
+      GIST_ID: 054b1958bd619172448d0e730de0cb47 # 👈 رقم الـ Gist الخاص بك
     steps:
       - name: Get Latest Release Tag
         id: get_tag
