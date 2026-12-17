@@ -1,52 +1,68 @@
-# ThemeSwitcher — Auto Dark Mode & 4K Wallpaper Changer for Windows 10/11
+<div align="center">
 
-![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet)
-![C#](https://img.shields.io/badge/Language-C%23-blue?style=for-the-badge&logo=csharp)
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078d4?style=for-the-badge&logo=windows)
-[![WinGet](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Medo-bit/054b1958bd619172448d0e730de0cb47/raw/winget-cdn.json&style=for-the-badge)](https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Medoo/ThemeSwitcher)
-[![Latest Release](https://img.shields.io/github/v/release/Medo-bit/ThemeSwitcher?style=for-the-badge&label=RELEASE&color=0078D4&logo=github&logoColor=white)](https://github.com/Medo-bit/ThemeSwitcher/releases/latest)
-![Architecture](https://img.shields.io/badge/Architecture-x64-success?style=for-the-badge)
+<img src="assets/icon.png" alt="Themorph" width="120" />
 
-### 🌓 Modern, ultra-lightweight, and 100% offline-first desktop utility
+# Themorph
+
+**Auto Light & Dark mode and curated 4K wallpapers for Windows 11 & Windows 10**
+<br>
+A sleek, lightweight Windows app that transitions your system theme with sunrise and sunset and keeps your desktop fresh with stunning 4K wallpapers—effortlessly in the background.
+
+<br>
+
+[![Latest Release](https://img.shields.io/github/v/release/Medo-bit/Themorph?style=flat-square&label=release&color=0078D4&logo=github&logoColor=white)](https://github.com/Medo-bit/Themorph/releases/latest)
+[![WinGet](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Medo-bit/054b1958bd619172448d0e730de0cb47/raw/winget-cdn.json&style=flat-square)](https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Medoo/Themorph)
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet)
+![C#](https://img.shields.io/badge/Language-C%23-512BD4?style=flat-square&logo=csharp)
+![Platform](https://img.shields.io/badge/Platform-Windows%2011%20%2F%2010-0078d4?style=flat-square&logo=windows)
+![Architecture](https://img.shields.io/badge/Architecture-x64-success?style=flat-square)
 
 🌐 [Arabic Version](README.ar.md)
 
-A blazing-fast, self-contained Windows application that seamlessly transitions your system theme between Light and Dark modes based on precise astronomical sunrise and sunset times.
-
----
+</div>
 
 <p align="center">
-  <img src="assets/preview.png" alt="ThemeSwitcher Preview" width="100%">
+  <img src="assets/preview.png" alt="Themorph Preview" width="100%">
 </p>
-
 
 ## 🚀 Key Features
 
-* **🌅 Smart Solar Sync & Offline-First:** Automatically calculates precise local sunrise and sunset times. It synchronizes solar data once per day and operates 100% offline via encrypted, resilient local caching.
-* **⚡ Instant Theme Engine (FastSwitch):** Switches instantly upon system startup, sleep wake, or screen unlock—minimizing screen flicker to the absolute minimum for an ultra-smooth transition, applying the target theme before the Windows desktop even finishes loading. Seamlessly updates all open and compatible Windows applications in real time, replicating the official Windows Settings behavior.
-* **🖼️ Up to 4K Wallpaper Gallery:** Discover, customize, and apply stunning high-resolution wallpapers (1080p, 2K, and up to 4K), featuring instant (0ms) local browsing and atomic multi-monitor synchronization.
-* **🔋 True Zero-Impact (0% CPU on Idle):** Built with an event-driven architecture that drops CPU usage strictly to 0% during idle, preserving battery life and leaving system resources completely untouched.
-* **🛡️ Theme State Enforcement & Anti-Tampering:** Safeguards your system registry theme keys, rolling back unauthorized external overrides while offering instant suspension right from the tray menu.
-* **📦 Fully Self-Contained (.NET 10):** Ready to run right out of the box with zero runtime dependencies. Everything the app needs is built-in—just download and launch.
-* **⚡ Zero-Latency Fluent UI:** A hardware-accelerated tray interface built with modern Windows materials (Mica/Acrylic), flawlessly tuned for high-refresh-rate displays (120Hz/144Hz+).
-* **📶 Resilient Network & Auto-Recovery:** Integrates smart three-way network sensing (NCSI/Checkpoints) to distinguish real internet access from local routing, safely scheduling background tasks without UI freezes.
-* **🔄 Built-in In-App Updater:** Check and install new releases seamlessly from inside the app without opening an external browser.
+* **🌅 Effortless Sunrise & Sunset Sync:** Automatically transitions between Light and Dark mode following your local day and night cycle—working reliably even when you're offline.
+* **⚡ Instant, Seamless Transitions:** Updates Windows and your open apps smoothly in real time, and stays perfectly in sync on startup, wake from sleep, or screen unlock.
+* **🖼️ Curated 4K Wallpaper Gallery:** Discover and apply high-resolution wallpapers up to 4K with automatic rotation, multi-monitor support, and smart matching for Light and Dark modes.
+* **🎛️ Quick Control from the Tray:** Pause automatic switching anytime, change themes or wallpapers in a single click, and keep your schedule protected from unexpected changes.
+* **🪶 Quiet & Battery-Friendly:** Built to stay out of your way, running silently in the background without slowing down your PC or draining battery life.
+* **✨ Modern Design & In-App Updates:** A clean, modern interface crafted to blend naturally with Windows 11 & Windows 10, featuring full English and Arabic support and effortless one-click updates inside the app.
+
+## 🔒 Privacy & Security
+
+* **No Personal Files or Tracking:** Never accesses, collects, or uploads your personal files, activity, or unique device/user identifiers—with zero ads or analytics tracking.
+* **Location Stays on Your Device:** Your location is used strictly locally to calculate sunrise and sunset times and is never sent externally.
+* **Privacy-Safe Error Diagnostics:** Every 48 hours (or upon a crash), Themorph checks its local error log and sends a report **only** if genuine errors were recorded—alongside any manual bug reports you choose to send. Reports contain strictly technical details (app version, Windows version, and encrypted error logs) with personal paths and sensitive details automatically stripped, and nothing is sent when the app runs normally with no errors.
+* **Verified Updates:** Every in-app update is verified for publisher authenticity before installation to protect your system from tampered packages.
 
 ## 📦 Installation & Updates
 
-You can install or upgrade ThemeSwitcher instantly using **winget** in Windows Terminal (or PowerShell):
+Install or upgrade **Themorph** anytime using **WinGet** in Windows Terminal or PowerShell:
 
+```powershell
 # Install
-```powershell
-winget install --id Medoo.ThemeSwitcher
-```
+winget install --id Medoo.Themorph
+
 # Update to the latest version
-```powershell
-winget upgrade --id Medoo.ThemeSwitcher
+winget upgrade --id Medoo.Themorph
 ```
-> 💡 **Prefer manual installation?** Download the latest standalone installer directly from [GitHub Releases](https://github.com/Medo-bit/ThemeSwitcher/releases/latest).
+
+> 💡 **Prefer manual installation?** Download the standalone installer directly from [GitHub Releases](https://github.com/Medo-bit/Themorph/releases/latest).
 
 ## 💻 System Requirements
-* **OS:** Windows 10 (Version 2004 or later) / Windows 11
+
+* **OS:** Windows 11 / Windows 10 (Version 2004 or later)
 * **Architecture:** x64
-* **Privileges:** Standard User (No Administrator rights required for daily operation)
+* **Setup:** Ready to run with no extra downloads (Administrator privileges required during installation only)
+
+## 📄 License & Copyright
+
+* **Copyright:** © 2026 Medoo Software. All rights reserved.
+* **License:** **Themorph** is proprietary, closed-source software provided free of charge for **personal use only** — see [LICENSE](LICENSE) for full terms *(Arabic version: [LICENSE.ar.txt](LICENSE.ar.txt))*.
+* **Third-Party Notices:** Incorporates open-source libraries under MIT and Apache-2.0 licenses — see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
