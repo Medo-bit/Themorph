@@ -1,0 +1,49 @@
+Copyright (c) 2026 Medoo Software. All rights reserved.
+
+Themorph is proprietary, closed-source software.
+
+Permission is granted to anyone to download and use the official compiled
+releases of Themorph free of charge for personal use only,
+subject to the following conditions:
+
+1. No Source Code License: The source code is not publicly licensed or
+   available for reuse.
+
+2. No Commercial Use, Modification, or Redistribution: You may not use
+   Themorph for commercial, corporate, or organizational purposes, and you
+   may not modify, decompile, reverse-engineer, disassemble, redistribute,
+   repackage, or sell Themorph or any part of it without prior written
+   permission from Medoo Software.
+
+3. Third-Party Components: Themorph incorporates third-party open-source
+   libraries (such as .NET Runtime, WPF-UI, H.NotifyIcon.Wpf, DotNetEnv,
+   Superpower, and System.ServiceProcess.ServiceController). See
+   THIRD-PARTY-NOTICES.txt for their respective copyright notices and
+   license texts.
+
+4. Third-Party Wallpaper Content: Wallpapers displayed or saved through
+   Themorph are retrieved from external public sources (such as Microsoft
+   Bing, Windows Spotlight, Google Earth, and NASA). All rights and
+   ownership of those images belong to their respective owners and
+   providers. They are provided for personal desktop and lock-screen use
+   only, and Medoo Software does not claim ownership of them or guarantee
+   the continued availability of any external source.
+
+5. Online Services, Location, and Diagnostic Reports: Themorph connects to
+   the internet to fetch wallpapers, check for updates and notices, and
+   translate wallpaper metadata when enabled. When automatic sunrise/sunset
+   theme switching is enabled, Themorph uses your approximate geographic
+   location (via Windows Location services or IP-based lookup, or manual
+   coordinates you enter) solely to calculate local solar times. To improve
+   stability, Themorph may automatically transmit sanitized, encrypted
+   technical diagnostic logs only when errors or crashes occur; error-free
+   logs are never transmitted, and no personal files or private user
+   content are collected.
+
+6. Disclaimer of Warranty and Limitation of Liability:
+   Themorph is provided free of charge on an "as-is" and "as-available"
+   basis, without warranties of any kind, whether express or implied. While
+   Medoo Software takes care to ensure the software is safe and reliable,
+   use of the software is at your own discretion, and Medoo Software shall
+   not be liable for any indirect, incidental, or unintended damages
+   arising from its use.
