@@ -93,7 +93,7 @@ jobs:
         run: |
           $tag = "${{ steps.get_tag.outputs.tag }}"
           $gistRawUrl = "https://gist.githubusercontent.com/${{ github.repository_owner }}/$env:GIST_ID/raw/winget-cdn.json"
-          $shieldsUrl = "https://img.shields.io/endpoint?url=$gistRawUrl"
+          $shieldsUrl = "https://img.shields.io/endpoint?url=$gistRawUrl&style=flat-square"
 
           for ($i = 1; $i -le 20; $i++) {
             try {
