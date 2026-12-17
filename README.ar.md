@@ -1,50 +1,76 @@
-# &rlm;ThemeSwitcher — التبديل التلقائي للوضع الداكن وخلفيات &lrm;4K&rlm; لويندوز &lrm;10/11&rlm;
+<div align="center">
 
-![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet)
-![C#](https://img.shields.io/badge/Language-C%23-blue?style=for-the-badge&logo=csharp)
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078d4?style=for-the-badge&logo=windows)
-[![WinGet](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Medo-bit/054b1958bd619172448d0e730de0cb47/raw/winget-cdn.json&style=for-the-badge)](https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Medoo/ThemeSwitcher)
-[![Latest Release](https://img.shields.io/github/v/release/Medo-bit/ThemeSwitcher?style=for-the-badge&label=RELEASE&color=0078D4&logo=github&logoColor=white)](https://github.com/Medo-bit/ThemeSwitcher/releases/latest)
-![Architecture](https://img.shields.io/badge/Architecture-x64-success?style=for-the-badge)
+<img src="assets/icon.png" alt="Themorph" width="120" />
 
-### 🌓 خفيفة، فائقة السرعة، وتعمل بالكامل بدون إنترنت (Offline-First)
+# Themorph
 
-🌐 [النسخة الإنجليزية](README.md)
+**&rlm;تبديل تلقائي للوضع الفاتح والداكن مع خلفيات &lrm;4K&rlm; مختارة لنظامي &lrm;Windows 11&rlm; و &lrm;Windows 10&rlm;**
+<br>
+&rlm;تطبيق ويندوز أنيق وخفيف يبدّل مظهر النظام تلقائياً مع شروق الشمس وغروبها، ويجدّد سطح مكتبك بخلفيات &lrm;4K&rlm; مبهرة بكل سلاسة في الخلفية.&rlm;
 
-تطبيق ويندوز متكامل وجاهز للتشغيل مباشرة دون متطلبات مسبقة (Self-Contained)، يقوم بتبديل ثيم النظام بسلاسة بين الوضعين الفاتح (Light) والداكن (Dark) بناءً على أوقات الشروق والغروب المحلية الدقيقة.
+<br>
 
----
+[![Latest Release](https://img.shields.io/github/v/release/Medo-bit/Themorph?style=flat-square&label=release&color=0078D4&logo=github&logoColor=white)](https://github.com/Medo-bit/Themorph/releases/latest)
+[![WinGet](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Medo-bit/054b1958bd619172448d0e730de0cb47/raw/winget-cdn.json&style=flat-square)](https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Medoo/Themorph)
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet)
+![C#](https://img.shields.io/badge/Language-C%23-512BD4?style=flat-square&logo=csharp)
+![Platform](https://img.shields.io/badge/Platform-Windows%2011%20%2F%2010-0078d4?style=flat-square&logo=windows)
+![Architecture](https://img.shields.io/badge/Architecture-x64-success?style=flat-square)
+
+🌐 [English Version](README.md)
+
+</div>
 
 <p align="center">
-  <img src="assets/preview.png" alt="ThemeSwitcher Preview" width="100%">
+  <img src="assets/preview.png" alt="Themorph Preview" width="100%">
 </p>
 
-## 🚀 الميزات الرئيسية
-* **🌅 مزامنة شمسية ذكية وأولوية للعمل أوفلاين:** يقوم بحساب أوقات الشروق والغروب المحلية بدقة متناهية؛ حيث يُزامن البيانات الشمسية مرة واحدة فقط يوميًا، ويعمل بنسبة 100% دون الحاجة إلى إنترنت عبر كاش محلي مشفر وسريع التعافي.
-* **⚡ محرك التبديل الفوري (FastSwitch):** يبدّل السمة فورًا عند بدء تشغيل النظام، أو الاستيقاظ من وضع السكون، أو فتح قفل الشاشة مع تقليل وميض الشاشة لأدنى حد ممكن لضمان انتقال سلس للغاية، وتطبيق السمة قبل اكتمال تحميل سطح المكتب. كما يقوم بمزامنة فورية وشاملة عبر جميع التطبيقات المفتوحة والمتوافقة في الوقت الفعلي، تمامًا كما تفعل إعدادات ويندوز الرسمية.
-* **🖼️ معرض خلفيات بدقّة تصل إلى 4K:** تصفح، وخصص، وطبق خلفيات مذهلة (بدقة 1080p و2K وحتى 4K)، مع تصفح محلي فوري (0ms) وتزامن ذري وسلس للشاشات المتعددة.
-* **🔋 انعدام تام لاستهلاك المعالج (0% CPU على الخمول):** مبني على بنية برمجية تعتمد على الاستماع للأحداث (Event-driven) تخفض استهلاك المعالج إلى 0% تمامًا أثناء خمول التطبيق؛ مما يحافظ على عمر البطارية وموارد الجهاز دون مساس.
-* **🛡️ فرض حالة الثيم ومكافحة التلاعب:** يحمي مفاتيح ريجستري الثيم الخاصة بنظامك تلقائيًا، حيث يعيد ضبط أي تعديل أو عبث خارجي غير مصرح به لحظيًا، مع إمكانية تعليق الحماية بمرونة عبر أيقونة شريط المهام (Disable ThemeSwitcher).
-* **📦 حزم مدمجة بالكامل (.NET 10):** لا حاجة لتثبيت بيئة دوت نت أو أي برامج تشغيل؛ التطبيق يحمل كافة ملفاته بداخله، فقط حمّل وشغّل فورًا.
-* **⚡ واجهة Fluent فائقة الاستجابة وتسريع عتادي (GPU):** قائمة شريط مهام مسبقة المعالجة بتأثيرات حركية مدعومة عتاديًا بالكامل (Mica/Acrylic)، ومتوافقة بسلاسة تامة مع الشاشات ذات معدلات التحديث العالية (120Hz / 144Hz وأعلى).
-* **📶 فحص ذكي ومستقر للشبكة:** فحص ثلاثي متقدم لحالة الاتصال يميز بدقة بين مجرد الارتباط بالراوتر والوصول الفعلي للإنترنت، مع جدولة المهام تلقائيًا في الخلفية دون أي تجميد للواجهة.
-* **🔄 مدير تحديثات مدمج:** فحص وتنزيل التحديثات الجديدة وتثبيتها بسلاسة من داخل التطبيق مباشرة دون الحاجة لفتح المتصفح.
-  
+<div dir="rtl">
+
+## 🚀 المزايا الرئيسية
+
+* **🌅 مزامنة تلقائية مع الشروق والغروب:** يتبدّل مظهر النظام تلقائياً بين الوضع الفاتح والداكن حسب توقيت النهار والليل في منطقتك، ويعمل بكفاءة حتى بدون اتصال بالإنترنت.
+* **⚡ انتقال فوري وسلس:** يحدّث مظهر ويندوز وتطبيقاتك المفتوحة لحظياً بنعومة، ويبقى متزامناً عند تشغيل الجهاز أو الاستيقاظ من السكون أو فتح القفل.
+* **🖼️ معرض خلفيات &lrm;4K&rlm; مختار بعناية:** استكشف وطبّق خلفيات عالية الدقة تصل إلى &lrm;4K&rlm; مع التبديل التلقائي، ودعم تعدد الشاشات، والمواءمة الذكية مع الوضع الفاتح والداكن.
+* **🎛️ تحكم سريع من شريط المهام:** أوقف التبديل التلقائي مؤقتاً في أي وقت، وبدّل المظهر أو الخلفية بنقرة واحدة، مع الحفاظ على جدولك المفضّل من أي تغييرات غير متوقعة.
+* **🪶 هادئ وصديق للبطارية:** مصمم ليعمل بصمت في الخلفية دون التأثير على أداء جهازك أو استهلاك البطارية.
+* **✨ تصميم عصري وتحديثات داخل التطبيق:** واجهة عصرية أنيقة تنسجم بسلاسة مع مظهر &lrm;Windows 11&rlm; و &lrm;Windows 10&rlm;، مع دعم كامل للغتين العربية والإنجليزية وتحديثات فورية بنقرة واحدة من داخل التطبيق.
+
+## 🔒 الخصوصية والأمان
+
+* **لا ملفات شخصية ولا تتبّع:** لا يجمع التطبيق ولا يرفع ملفاتك الشخصية أو نشاطك أو أي معرّفات فريدة لجهازك أو حسابك، وخالٍ تماماً من الإعلانات وأدوات التتبّع والتحليلات.
+* **موقعك يبقى على جهازك:** تُستخدم بيانات الموقع محلياً فقط لحساب أوقات الشروق والغروب ولا يتم إرسالها إلى أي جهة خارجية.
+* **تشخيص أخطاء آمن للخصوصية:** كل 48 ساعة (أو عند حدوث تعطل)، يفحص Themorph سجل الأخطاء المحلي ولا يُرسل تقريرًا **إلا** إذا تم تسجيل أخطاء فعلية—إلى جانب أي بلاغ يدوي تختار إرساله بنفسك. تقتصر التقارير على تفاصيل تقنية بحتة (إصدار التطبيق، وإصدار Windows، وسجل الخطأ المشفّر) مع حذف المسارات الشخصية والتفاصيل الحساسة تلقائيًا، ولا يُرسل أي شيء عند عمل التطبيق بشكل طبيعي دون أخطاء.
+* **تحديثات موثوقة ومُتحقَّق منها:** يتم التحقق من هوية الناشر وموثوقية الحزمة قبل تثبيت أي تحديث من داخل التطبيق لحماية جهازك من الملفات غير الموثوقة.
+
 ## 📦 التثبيت والتحديث
 
-يمكنك تثبيت ThemeSwitcher أو ترقيته لأحدث إصدار عبر أداة **winget** في Windows Terminal (أو PowerShell):
+يمكنك تثبيت **&lrm;Themorph&rlm;** أو ترقيته في أي وقت عبر **&lrm;WinGet&rlm;** في &lrm;Windows Terminal&rlm; أو &lrm;PowerShell&rlm;:
 
+<div dir="ltr">
+
+```powershell
 # التثبيت
-```powershell
-winget install --id Medoo.ThemeSwitcher
-```
-# التحديث لآخر إصدار
-```powershell
-winget upgrade --id Medoo.ThemeSwitcher
-```
-> 💡 **تُفضّل التثبيت اليدوي؟** حمّل أحدث حزمة تثبيت مستقلة مباشرةً من صفحة [إصدارات GitHub](https://github.com/Medo-bit/ThemeSwitcher/releases/latest).
+winget install --id Medoo.Themorph
 
-## 💻 متطلبات النظام
-* **نظام التشغيل:** ويندوز 10 (إصدار 2004 أو أحدث) / ويندوز 11
-* **المعمارية:** x64
-* **الصلاحيات:** مستخدم عادي Standard User (لا يتطلب صلاحيات مسؤول للتشغيل اليومي)
+# التحديث إلى أحدث إصدار
+winget upgrade --id Medoo.Themorph
+```
+
+</div>
+
+> 💡 **تفضّل التثبيت اليدوي؟** حمّل المثبّت المستقل مباشرة من [إصدارات &lrm;GitHub&rlm;](https://github.com/Medo-bit/Themorph/releases/latest).
+
+## 💻 متطلبات التشغيل
+
+* **نظام التشغيل:** &lrm;Windows 11&rlm; / &lrm;Windows 10&rlm; (إصدار &lrm;2004&rlm; أو أحدث)
+* **المعمارية:** &lrm;x64&rlm;
+* **الإعداد:** جاهز للعمل مباشرة بدون تحميلات إضافية (يتطلب صلاحيات مسؤول عند التثبيت فقط)
+
+## 📄 الترخيص وحقوق النشر
+
+* **حقوق النشر:** © &lrm;2026 Medoo Software&rlm;. جميع الحقوق محفوظة.
+* **الترخيص:** برنامج **&lrm;Themorph&rlm;** مملوك ومغلق المصدر، ومُتاح مجاناً **للاستخدام الشخصي فقط** — راجع [ملف الترخيص (&lrm;LICENSE&rlm;)](LICENSE) *(أو [النسخة العربية](LICENSE.ar.txt))* للاطلاع على الشروط الكاملة.
+* **إشعارات الطرف الثالث:** يعتمد التطبيق على مكتبات مفتوحة المصدر برخصتي &lrm;MIT&rlm; و&lrm;Apache-2.0&rlm; — راجع [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+</div>
