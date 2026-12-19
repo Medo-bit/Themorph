@@ -40,6 +40,13 @@ A sleek, lightweight Windows app that transitions your system theme with sunrise
 * **Location Stays on Your Device:** Your location is used strictly locally to calculate sunrise and sunset times and is never sent externally.
 * **Privacy-Safe Error Diagnostics:** Every 48 hours (or upon a crash), Themorph checks its local error log and sends a report **only** if genuine errors were recorded—alongside any manual bug reports you choose to send. Reports contain strictly technical details (app version, Windows version, and encrypted error logs) with personal paths and sensitive details automatically stripped, and nothing is sent when the app runs normally with no errors.
 * **Verified Updates:** Every in-app update is verified for publisher authenticity before installation to protect your system from tampered packages.
+* **Self-Signed Code-Signing Certificate (Transparency Notice):** Because Themorph is an independent free project without an annual commercial code-signing certificate, its binaries and installer are signed with a self-signed certificate (`CN=Medoo Software`). During installation, the installer registers this certificate in Windows' Trusted Root store so Windows recognizes Themorph's digital signatures and updates smoothly. The certificate is strictly restricted to **Code Signing only** (`CA = false`, `EKU: 1.3.6.1.5.5.7.3.3`) and **cannot** be used to sign or intercept websites or HTTPS/TLS traffic. You can verify its SHA-1 thumbprint or remove it anytime via `certlm.msc` → *Trusted Root Certification Authorities* → *Certificates* → `Medoo Software` (Themorph's built-in signature verification continues to work even if removed):
+   <details>
+  <summary>View SHA-1 Thumbprints</summary>
+
+  * `RSA-4096 / SHA-384` (v5.0.0+ rotation): `BB037A61CB265BE779DD2FC90B25F72C41141EB4`
+  * `RSA-2048 / SHA-256` (legacy compatibility): `A9254F29E351D63944F5D5BD709CEDDF2DCC33A8`
+  </details>
 
 ## 📦 Installation & Updates
 
