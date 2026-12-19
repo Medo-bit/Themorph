@@ -40,7 +40,18 @@ subject to the following conditions:
    logs are never transmitted, and no personal files or private user
    content are collected.
 
-6. Disclaimer of Warranty and Limitation of Liability:
+6. Digital Signature & Self-Signed Certificate: Official releases of
+   Themorph are signed with a self-signed code-signing certificate issued
+   by Medoo Software. During installation, the installer registers this
+   certificate in Windows' Trusted Root Certification Authorities store so
+   Windows can recognize the application's digital signatures and updates.
+   The certificate is strictly restricted to code signing (non-CA) and
+   cannot be used to sign websites or intercept HTTPS/TLS traffic. You may
+   inspect or remove it at any time via Windows Certificate Manager
+   (certlm.msc), and Themorph's built-in integrity checks will continue to
+   function.
+
+7. Disclaimer of Warranty and Limitation of Liability:
    Themorph is provided free of charge on an "as-is" and "as-available"
    basis, without warranties of any kind, whether express or implied. While
    Medoo Software takes care to ensure the software is safe and reliable,
